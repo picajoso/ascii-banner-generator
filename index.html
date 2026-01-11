@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCII Banner Generator | Terminal Edition</title>
+    <meta name="description" content="Generate retro terminal-style ASCII banners. Copy and paste into your terminal.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/figlet@1.7.0/lib/figlet.js"></script>
+</head>
+
+<body>
+    <div class="terminal-container">
+        <header class="terminal-header">
+            <pre class="header-pre">
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║      WELCOME TO ASCII GENERATOR v1.0.0 (DEXTER EDITION)       ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝</pre>
+        </header>
+
+        <main class="terminal-content">
+            <div class="input-section">
+                <div class="prompt-line">
+                    <span class="prompt">></span>
+                    <input type="text" id="text-input" placeholder="TYPE_YOUR_TEXT_HERE..." autofocus
+                        spellcheck="false">
+                    <span class="cursor">_</span>
+                </div>
+
+                <div class="controls">
+                    <div class="control-group">
+                        <label for="font-select">SELECT_FONT:</label>
+                        <select id="font-select">
+                            <optgroup label="★ Popular Fonts">
+                                <option value="ANSI Shadow" selected>ANSI Shadow (Dexter Style)</option>
+                                <option value="Standard">Standard</option>
+                                <option value="Slant">Slant</option>
+                                <option value="Big">Big</option>
+                                <option value="Block">Block</option>
+                                <option value="Bubble">Bubble</option>
+                                <option value="Shadow">Shadow</option>
+                                <option value="Bloody">Bloody</option>
+                                <option value="Banner">Banner</option>
+                                <option value="3D-ASCII">3D-ASCII</option>
+                                <option value="Graffiti">Graffiti</option>
+                                <option value="Star Wars">Star Wars</option>
+                            </optgroup>
+                            <optgroup label="ANSI Fonts">
+                                <option value="ANSI Regular">ANSI Regular</option>
+                                <option value="Calvin S">Calvin S</option>
+                                <option value="DOS Rebel">DOS Rebel</option>
+                                <option value="Electronic">Electronic</option>
+                                <option value="Elite">Elite</option>
+                                <option value="Ivrit">Ivrit</option>
+                                <option value="NV Script">NV Script</option>
+                                <option value="THIS">THIS</option>
+                            </optgroup>
+                            <optgroup label="Other FIGlet Fonts (A-D)">
+                                <option value="3D Diagonal">3D Diagonal</option>
+                                <option value="3x5">3x5</option>
+                                <option value="4Max">4Max</option>
+                                <option value="5 Line Oblique">5 Line Oblique</option>
+                                <option value="Acrobatic">Acrobatic</option>
+                                <option value="Alligator">Alligator</option>
+                                <option value="Alligator2">Alligator2</option>
+                                <option value="Alphabet">Alphabet</option>
+                                <option value="Avatar">Avatar</option>
+                                <option value="Banner3">Banner3</option>
+                                <option value="Banner4">Banner4</option>
+                                <option value="Barbwire">Barbwire</option>
+                                <option value="Basic">Basic</option>
+                                <option value="Bear">Bear</option>
+                                <option value="Bell">Bell</option>
+                                <option value="Benjamin">Benjamin</option>
+                                <option value="Big Chief">Big Chief</option>
+                                <option value="Bigfig">Bigfig</option>
+                                <option value="Binary">Binary</option>
+                                <option value="Blocks">Blocks</option>
+                                <option value="Bolger">Bolger</option>
+                                <option value="Braced">Braced</option>
+                                <option value="Bright">Bright</option>
+                                <option value="Broadway">Broadway</option>
+                                <option value="Bulbhead">Bulbhead</option>
+                                <option value="Caligraphy">Caligraphy</option>
+                                <option value="Caligraphy2">Caligraphy2</option>
+                                <option value="Cards">Cards</option>
+                                <option value="Catwalk">Catwalk</option>
+                                <option value="Chiseled">Chiseled</option>
+                                <option value="Chunky">Chunky</option>
+                                <option value="Coinstak">Coinstak</option>
+                                <option value="Cola">Cola</option>
+                                <option value="Colossal">Colossal</option>
+                                <option value="Computer">Computer</option>
+                                <option value="Contessa">Contessa</option>
+                                <option value="Contrast">Contrast</option>
+                                <option value="Cosmike">Cosmike</option>
+                                <option value="Crawford">Crawford</option>
+                                <option value="Crawford2">Crawford2</option>
+                                <option value="Crazy">Crazy</option>
+                                <option value="Cricket">Cricket</option>
+                                <option value="Cursive">Cursive</option>
+                                <option value="Cyberlarge">Cyberlarge</option>
+                                <option value="Cybermedium">Cybermedium</option>
+                                <option value="Cybersmall">Cybersmall</option>
+                                <option value="Cygnet">Cygnet</option>
+                                <option value="DANC4">DANC4</option>
+                                <option value="Dancing Font">Dancing Font</option>
+                                <option value="Decimal">Decimal</option>
+                                <option value="Def Leppard">Def Leppard</option>
+                                <option value="Delta Corps Priest 1">Delta Corps Priest 1</option>
+                                <option value="Diamond">Diamond</option>
+                                <option value="Diet Cola">Diet Cola</option>
+                                <option value="Digital">Digital</option>
+                                <option value="Doh">Doh</option>
+                                <option value="Doom">Doom</option>
+                                <option value="Dot Matrix">Dot Matrix</option>
+                                <option value="Double">Double</option>
+                                <option value="Double Shorts">Double Shorts</option>
+                                <option value="Dr Pepper">Dr Pepper</option>
+                                <option value="DWhistled">DWhistled</option>
+                            </optgroup>
+                            <optgroup label="Other FIGlet Fonts (E-L)">
+                                <option value="Efti Chess">Efti Chess</option>
+                                <option value="Efti Font">Efti Font</option>
+                                <option value="Efti Italic">Efti Italic</option>
+                                <option value="Efti Piti">Efti Piti</option>
+                                <option value="Efti Robot">Efti Robot</option>
+                                <option value="Efti Wall">Efti Wall</option>
+                                <option value="Efti Water">Efti Water</option>
+                                <option value="Epic">Epic</option>
+                                <option value="Fender">Fender</option>
+                                <option value="Filter">Filter</option>
+                                <option value="Fire Font-k">Fire Font-k</option>
+                                <option value="Fire Font-s">Fire Font-s</option>
+                                <option value="Flipped">Flipped</option>
+                                <option value="Flower Power">Flower Power</option>
+                                <option value="Four Tops">Four Tops</option>
+                                <option value="Fraktur">Fraktur</option>
+                                <option value="Fun Face">Fun Face</option>
+                                <option value="Fun Faces">Fun Faces</option>
+                                <option value="Fuzzy">Fuzzy</option>
+                                <option value="Georgi16">Georgi16</option>
+                                <option value="Georgia11">Georgia11</option>
+                                <option value="Ghost">Ghost</option>
+                                <option value="Ghoulish">Ghoulish</option>
+                                <option value="Glenyn">Glenyn</option>
+                                <option value="Goofy">Goofy</option>
+                                <option value="Gothic">Gothic</option>
+                                <option value="Graceful">Graceful</option>
+                                <option value="Gradient">Gradient</option>
+                                <option value="Greek">Greek</option>
+                                <option value="Heart Left">Heart Left</option>
+                                <option value="Heart Right">Heart Right</option>
+                                <option value="Henry 3D">Henry 3D</option>
+                                <option value="Hex">Hex</option>
+                                <option value="Hieroglyphs">Hieroglyphs</option>
+                                <option value="Hollywood">Hollywood</option>
+                                <option value="Horizontal Left">Horizontal Left</option>
+                                <option value="Horizontal Right">Horizontal Right</option>
+                                <option value="ICL-1900">ICL-1900</option>
+                                <option value="Impossible">Impossible</option>
+                                <option value="Isometric1">Isometric1</option>
+                                <option value="Isometric2">Isometric2</option>
+                                <option value="Isometric3">Isometric3</option>
+                                <option value="Isometric4">Isometric4</option>
+                                <option value="Italic">Italic</option>
+                                <option value="Jacky">Jacky</option>
+                                <option value="Jazmine">Jazmine</option>
+                                <option value="Jerusalem">Jerusalem</option>
+                                <option value="JS Block Letters">JS Block Letters</option>
+                                <option value="JS Bracket Letters">JS Bracket Letters</option>
+                                <option value="JS Capital Curves">JS Capital Curves</option>
+                                <option value="JS Cursive">JS Cursive</option>
+                                <option value="JS Stick Letters">JS Stick Letters</option>
+                                <option value="Katakana">Katakana</option>
+                                <option value="Kban">Kban</option>
+                                <option value="Keyboard">Keyboard</option>
+                                <option value="Knob">Knob</option>
+                                <option value="Konto">Konto</option>
+                                <option value="Konto Slant">Konto Slant</option>
+                                <option value="Larry 3D">Larry 3D</option>
+                                <option value="LCD">LCD</option>
+                                <option value="Lean">Lean</option>
+                                <option value="Letters">Letters</option>
+                                <option value="Lil Devil">Lil Devil</option>
+                                <option value="Line Blocks">Line Blocks</option>
+                                <option value="Linux">Linux</option>
+                                <option value="Lockergnome">Lockergnome</option>
+                            </optgroup>
+                            <optgroup label="Other FIGlet Fonts (M-R)">
+                                <option value="Madrid">Madrid</option>
+                                <option value="Marquee">Marquee</option>
+                                <option value="Maxfour">Maxfour</option>
+                                <option value="Merlin1">Merlin1</option>
+                                <option value="Mike">Mike</option>
+                                <option value="Mini">Mini</option>
+                                <option value="Mirror">Mirror</option>
+                                <option value="Mnemonic">Mnemonic</option>
+                                <option value="Modular">Modular</option>
+                                <option value="Morse">Morse</option>
+                                <option value="Moscow">Moscow</option>
+                                <option value="Mshebrew210">Mshebrew210</option>
+                                <option value="Muzzle">Muzzle</option>
+                                <option value="Nancyj">Nancyj</option>
+                                <option value="Nancyj-Fancy">Nancyj-Fancy</option>
+                                <option value="Nancyj-Improved">Nancyj-Improved</option>
+                                <option value="Nancyj-Underlined">Nancyj-Underlined</option>
+                                <option value="Nipples">Nipples</option>
+                                <option value="NScript">NScript</option>
+                                <option value="NT Greek">NT Greek</option>
+                                <option value="O8">O8</option>
+                                <option value="OS2">OS2</option>
+                                <option value="Ogre">Ogre</option>
+                                <option value="Old Banner">Old Banner</option>
+                                <option value="Pawp">Pawp</option>
+                                <option value="Peaks">Peaks</option>
+                                <option value="Peaks Slant">Peaks Slant</option>
+                                <option value="Pebbles">Pebbles</option>
+                                <option value="Pepper">Pepper</option>
+                                <option value="Poison">Poison</option>
+                                <option value="Puffy">Puffy</option>
+                                <option value="Puzzle">Puzzle</option>
+                                <option value="Pyramid">Pyramid</option>
+                                <option value="Rammstein">Rammstein</option>
+                                <option value="Rectangles">Rectangles</option>
+                                <option value="Red Phoenix">Red Phoenix</option>
+                                <option value="Relief">Relief</option>
+                                <option value="Relief2">Relief2</option>
+                                <option value="Reverse">Reverse</option>
+                                <option value="Roman">Roman</option>
+                                <option value="Rot13">Rot13</option>
+                                <option value="Rotated">Rotated</option>
+                                <option value="Rounded">Rounded</option>
+                                <option value="Rowan Cap">Rowan Cap</option>
+                                <option value="Rozzo">Rozzo</option>
+                                <option value="Runic">Runic</option>
+                                <option value="Runyc">Runyc</option>
+                            </optgroup>
+                            <optgroup label="Other FIGlet Fonts (S-Z)">
+                                <option value="S Blood">S Blood</option>
+                                <option value="Santa Clara">Santa Clara</option>
+                                <option value="Script">Script</option>
+                                <option value="Serifcap">Serifcap</option>
+                                <option value="Short">Short</option>
+                                <option value="Shimrod">Shimrod</option>
+                                <option value="Slant Relief">Slant Relief</option>
+                                <option value="Slide">Slide</option>
+                                <option value="Small">Small</option>
+                                <option value="Small Caps">Small Caps</option>
+                                <option value="Small Keyboard">Small Keyboard</option>
+                                <option value="Small Poison">Small Poison</option>
+                                <option value="Small Script">Small Script</option>
+                                <option value="Small Shadow">Small Shadow</option>
+                                <option value="Small Slant">Small Slant</option>
+                                <option value="Small Tengwar">Small Tengwar</option>
+                                <option value="Soft">Soft</option>
+                                <option value="Speed">Speed</option>
+                                <option value="Spliff">Spliff</option>
+                                <option value="Stacey">Stacey</option>
+                                <option value="Stampate">Stampate</option>
+                                <option value="Stampatello">Stampatello</option>
+                                <option value="Stellar">Stellar</option>
+                                <option value="Stforek">Stforek</option>
+                                <option value="Stick Letters">Stick Letters</option>
+                                <option value="Stop">Stop</option>
+                                <option value="Straight">Straight</option>
+                                <option value="Stronger Than All">Stronger Than All</option>
+                                <option value="Sub-Zero">Sub-Zero</option>
+                                <option value="Swamp Land">Swamp Land</option>
+                                <option value="Swan">Swan</option>
+                                <option value="Sweet">Sweet</option>
+                                <option value="Tanja">Tanja</option>
+                                <option value="Tengwar">Tengwar</option>
+                                <option value="Term">Term</option>
+                                <option value="Test1">Test1</option>
+                                <option value="The Edge">The Edge</option>
+                                <option value="Thick">Thick</option>
+                                <option value="Thin">Thin</option>
+                                <option value="Thorned">Thorned</option>
+                                <option value="Three Point">Three Point</option>
+                                <option value="Ticks">Ticks</option>
+                                <option value="Ticks Slant">Ticks Slant</option>
+                                <option value="Tiles">Tiles</option>
+                                <option value="Tinker-Toy">Tinker-Toy</option>
+                                <option value="Tombstone">Tombstone</option>
+                                <option value="Train">Train</option>
+                                <option value="Trek">Trek</option>
+                                <option value="Tsalagi">Tsalagi</option>
+                                <option value="Tubular">Tubular</option>
+                                <option value="Twisted">Twisted</option>
+                                <option value="Two Point">Two Point</option>
+                                <option value="Univers">Univers</option>
+                                <option value="USA Flag">USA Flag</option>
+                                <option value="Varsity">Varsity</option>
+                                <option value="Wavy">Wavy</option>
+                                <option value="Weird">Weird</option>
+                                <option value="Wet Letter">Wet Letter</option>
+                                <option value="Whimsy">Whimsy</option>
+                                <option value="Wow">Wow</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    <button id="copy-btn" class="terminal-btn">COPY_TO_CLIPBOARD</button>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <div class="output-border">
+                    <div class="border-top">||============================================================||</div>
+                    <div class="canvas-wrapper">
+                        <pre id="ascii-output">LOADING_DEXTER_MODULE...</pre>
+                    </div>
+                    <div class="border-bottom">||============================================================||</div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="terminal-footer">
+            <p>Your AI assistant for deep ASCII research.</p>
+            <p>Ready for terminal injection...</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
